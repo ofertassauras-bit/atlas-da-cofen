@@ -638,13 +638,6 @@ html[data-cargo-atual=oficial] [data-cargo=escrevente]{display:none!important}
     var io = new IntersectionObserver(function(es){ es.forEach(function(e){ e.target.setAttribute('data-offscreen', e.isIntersecting ? 'false' : 'true'); }); }, {rootMargin:'200px 0px'});
     $$('.auto-gallery').forEach(function(g){ io.observe(g); });
   }
-
-  /* ---------- CTAs: evento de início de checkout (só dispara se um pixel for instalado por você) ---------- */
-  $$('.js-cta').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      try { if (window.fbq) window.fbq('track', 'InitiateCheckout'); } catch(e){}
-    });
-  });
 })();
 </script>
 <script id="redirect-params">
